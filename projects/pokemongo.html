@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pokémon Go — RWD · Minnie Park</title>
+  <meta name="description" content="Pokémon Go responsive website redesign (RWD) case study by Minnie Park — UX research, grid system, restructuring content and interaction design for the official website.">
+  <meta property="og:title" content="Pokémon Go — RWD · Minnie Park">
+  <meta property="og:description" content="Pokémon Go official website responsive redesign case study.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700;800&family=Radley:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Minnie Park — home">
+        <img src="../assets/img/logo-minnie-park.png" alt="Minnie Park" width="144" height="31">
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <details class="nav-dd">
+          <summary>Work</summary>
+          <ul class="nav-dd__menu">
+            <li><a href="duolingo.html">Duolingo <small>App redesign</small></a></li>
+            <li><a href="helpuwell.html">Help Ü Well <small>UX design</small></a></li>
+            <li><a href="pokemongo.html" aria-current="page">Pokémon Go <small>RWD</small></a></li>
+            <li class="is-disabled"><span>AHC <small>Strategy</small></span></li>
+          </ul>
+        </details>
+        <a href="../about.html">About</a>
+        <a class="nav-cta" href="mailto:parkminnie@gmail.com">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="project">
+      <header class="project-hero project-hero--pokemongo" style="--hero-bg: #ffeef8">
+        <div class="wrap project-hero__inner">
+          <div class="project-hero__copy">
+            <a class="back-link" href="../index.html#work">← All work</a>
+            <p class="project-kicker">RWD</p>
+            <h1>Pokémon Go</h1>
+            <p class="project-hero__sub">AR mobile game official website</p>
+            <ul class="chips">
+              <li>#case study</li>
+              <li>#responsive web design</li>
+              <li>#UX design</li>
+            </ul>
+          </div>
+          <div class="project-hero__media">
+            <img src="../assets/img/card-pokemongo.png" alt="Pokémon Go official website shown on desktop and mobile" width="501" height="351">
+          </div>
+        </div>
+      </header>
+
+      <div class="wrap wrap--narrow project-body">
+        <!-- 01 · Design challenge -->
+        <section class="block" id="challenge">
+          <div class="block__head">
+            <span class="block__num">01</span>
+            <h2>Design Challenge</h2>
+          </div>
+          <p class="block__lead"><strong>How might we</strong> help users to <strong>easy to use, fun to play</strong> but constantly learning languages and <strong>keep the momentum</strong> in a long run?</p>
+          <p>Studies have shown that <strong>personalization and interactive communication</strong> could be the key value to support users maintaining their learnings.</p>
+
+          <hr class="divider">
+
+          <p>Pokémon Go is a globally well-known augmented reality (AR) mobile game that lets users explore and catch the characters — numerous monsters appear based on the story line of the Pokémon animation. By using high technology, augmented reality, it offers users a more realistic feeling of playing the game.</p>
+          <p>This project focuses closely on their official website, especially for new users to get more information about the game and easily understand the meaning of each component while exploring the landing page.</p>
+
+          <div class="meta-grid">
+            <div class="meta-card meta-card--arrow">
+              <span class="meta-card__label">My role</span>
+              <ul>
+                <li>User Research,</li>
+                <li>ideation,</li>
+                <li>prototyping,</li>
+                <li>interaction design</li>
+              </ul>
+            </div>
+            <div class="meta-card meta-card--arrow">
+              <span class="meta-card__label">Duration</span>
+              <ul>
+                <li>6 weeks</li>
+              </ul>
+              <span class="meta-card__label" style="margin-top: 12px">Type</span>
+              <ul>
+                <li>Individual Project</li>
+              </ul>
+            </div>
+            <div class="meta-card meta-card--arrow">
+              <span class="meta-card__label">Tools</span>
+              <ul>
+                <li>Figma,</li>
+                <li>Miro,</li>
+                <li>MS Office,</li>
+                <li>some writing implements</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 02 · Concerns -->
+        <section class="block" id="concerns">
+          <div class="block__head">
+            <span class="block__num">02</span>
+            <h2>Concerns</h2>
+          </div>
+          <h3>Existing Design</h3>
+
+          <div class="feature-grid" style="margin-top: 20px">
+            <div class="feature-card">
+              <div class="feature-card__head">
+                <span class="feature-card__num">01</span>
+                <h3>Less attractive main pages with contents and interactions</h3>
+              </div>
+              <p style="font-size: 15.5px; margin: 0">The official website is outdated, or has much less care to highlight important contents especially for new users. It only updates on latest news, which links from the mobile app directly to the news page for existing users.</p>
+              <div class="feature-card__media">
+                <img src="../assets/img/pokemongo-issue-1.jpg" alt="Original Pokémon Go website main page" width="471" height="254" class="zoomable" loading="lazy">
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-card__head">
+                <span class="feature-card__num">02</span>
+                <h3>Hard to understand key features of the game or how to play for beginners</h3>
+              </div>
+              <p style="font-size: 15.5px; margin: 0">It provides images of some functions like catching the ball, displaying a Poké Stop, or Team GO Rocket, but it does not explain how to use them for new users to understand.</p>
+              <div class="feature-card__media">
+                <img src="../assets/img/pokemongo-issue-2.jpg" alt="Original Pokémon Go website feature section" width="484" height="283" class="zoomable" loading="lazy">
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-card__head">
+                <span class="feature-card__num">03</span>
+                <h3>Unmatching with the YouTube official site</h3>
+              </div>
+              <p style="font-size: 15.5px; margin: 0">Main pages and banners are unmatching with the official YouTube channel and webpage, which confuses users in understanding the meaning.</p>
+              <div class="feature-card__media">
+                <img src="../assets/img/pokemongo-issue-3.jpg" alt="Pokémon Go YouTube channel banners" width="466" height="257" class="zoomable" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 03 · Secondary research -->
+        <section class="block" id="research">
+          <div class="block__head">
+            <span class="block__num">03</span>
+            <h2>Secondary Research</h2>
+          </div>
+          <p>The desk research has been conducted to understand the current BI (Brand Identification) and key visuals on the app and official sites including the YouTube channel. Hence, key players’ official websites have been reviewed as below.</p>
+
+          <h3 style="margin-top: 30px">Key Competitors’ Analysis</h3>
+          <p style="margin-top: 10px">Based on the analysis of key competitors, some insights have been found as below.</p>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 04 · Key findings -->
+        <section class="block" id="findings">
+          <div class="block__head">
+            <span class="block__num">04</span>
+            <h2>Key Findings</h2>
+          </div>
+          <ul class="check-list">
+            <li>User Interaction</li>
+            <li>Add videos</li>
+            <li>Connect to other menus for more information</li>
+          </ul>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 05 · Process -->
+        <section class="block" id="process">
+          <div class="block__head">
+            <span class="block__num">05</span>
+            <h2>Process</h2>
+          </div>
+
+          <h3>1. Create a grid outline to design a responsive website</h3>
+          <p style="margin-top: 10px">More attractive interactions, but including a responsive website is essential these days. Therefore, the size of three different devices — desktop, tablet, mobile — has been considered with a different grid layout.</p>
+
+          <div class="spec-list" style="margin-top: 22px">
+            <div class="spec">
+              <div class="spec__head">
+                <span class="spec__device">Desktop : 1920px</span>
+                <span class="spec__meta">Columns : 6 · Margin : 300 · Gutter : 20</span>
+              </div>
+              <img src="../assets/img/pokemongo-grid-1920.jpg" alt="Desktop 1920px grid layout" width="1921" height="300" class="zoomable" loading="lazy">
+            </div>
+            <div class="spec">
+              <div class="spec__head">
+                <span class="spec__device">Tablet : 1024px</span>
+                <span class="spec__meta">Columns : 12 · Margin : 50 · Gutter : 20</span>
+              </div>
+              <img src="../assets/img/pokemongo-grid-1024.jpg" alt="Tablet 1024px grid layout" width="1025" height="300" class="zoomable" loading="lazy">
+            </div>
+            <div class="spec">
+              <div class="spec__head">
+                <span class="spec__device">Tablet : 768px</span>
+                <span class="spec__meta">Columns : 6 · Margin : 50 · Gutter : 20</span>
+              </div>
+              <img src="../assets/img/pokemongo-grid-768.jpg" alt="Tablet 768px grid layout" width="769" height="300" class="zoomable" loading="lazy">
+            </div>
+            <div class="spec">
+              <div class="spec__head">
+                <span class="spec__device">Mobile : 375px</span>
+                <span class="spec__meta">Columns : 6 · Margin : 16 · Gutter : 20</span>
+              </div>
+              <img src="../assets/img/pokemongo-grid-375.jpg" alt="Mobile 375px grid layout" width="376" height="300" class="zoomable" loading="lazy">
+            </div>
+          </div>
+
+          <h3 style="margin-top: 52px">2. Restructuring each topic</h3>
+          <p style="margin-top: 10px">Hierarchy of each component on the main page needed to be re-organized for users to easily understand and follow the contents.</p>
+
+          <div class="split split--top" style="margin-top: 22px">
+            <div class="note-list" style="margin-top: 0">
+              <div class="note">Added recent/popular video clips provided from the official YouTube channel to match and attract users.</div>
+              <div class="note">Highlights current festivals of the app to give some idea and offer a ‘call to action’ to easily access further information.</div>
+              <div class="note">Displayed in chronological order and included more interactions for fun to use.</div>
+              <div class="note">Highlighted the AR platform in Pokémon Go, which is the most trending technology these days, and enables users to get further information if needed.</div>
+              <div class="note">Tied spread information with more explanation and included interactions for fun to use. Also, added CTAs to easily access detail pages of other menus.</div>
+              <div class="note">Highlight additional features to share information with users and ended with attractive images to get downloads.</div>
+            </div>
+            <figure class="figure figure--plain">
+              <img src="../assets/img/pokemongo-restructure.jpg" alt="Restructured Pokémon Go homepage — desktop mockup" width="471" height="2204" class="zoomable" loading="lazy">
+            </figure>
+          </div>
+
+          <h3 style="margin-top: 52px">3. Added User Interactions</h3>
+          <p style="margin-top: 10px">Display 4 different video clips at the hero section for users to get some ideas in a more attractive way.</p>
+          <p>Card type interaction for the news.</p>
+          <p>Highlight key features of playing the app and be able to get further information by clicking each.</p>
+
+          <figure class="figure" style="margin-top: 24px">
+            <img src="../assets/img/pokemongo-showcase.jpg" alt="Pokémon Go redesigned website showcase" width="1192" height="835" class="zoomable" loading="lazy">
+          </figure>
+        </section>
+      </div>
+
+      <!-- 06 · Final design -->
+      <div class="wrap project-body">
+        <section class="block" id="final">
+          <div class="block__head">
+            <span class="block__num">06</span>
+            <h2>Final Design</h2>
+          </div>
+          <div class="phone-wall cols-4" style="margin-top: 14px; align-items: start">
+            <img src="../assets/img/pokemongo-final-desktop.jpg" alt="Final design — desktop (1920px)" width="383" height="1791" class="zoomable" loading="lazy">
+            <img src="../assets/img/pokemongo-final-tablet.jpg" alt="Final design — tablet (1024px)" width="204" height="1791" class="zoomable" loading="lazy">
+            <img src="../assets/img/pokemongo-final-768.jpg" alt="Final design — tablet (768px)" width="149" height="1254" class="zoomable" loading="lazy">
+            <img src="../assets/img/pokemongo-final-mobile.jpg" alt="Final design — mobile (375px)" width="113" height="1791" class="zoomable" loading="lazy">
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <section class="more-work" aria-label="More work">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-label">More work</span>
+            <h2>Other projects</h2>
+          </div>
+          <p><a href="../index.html#work">← Back to all work</a></p>
+        </div>
+        <div class="more-work__grid">
+          <a class="mini-card" href="duolingo.html" style="--mini-bg: var(--green-soft)">
+            <div class="mini-card__media">
+              <img src="../assets/img/thumb-duolingo.png" alt="Duolingo app redesign cover" width="381" height="379" loading="lazy">
+            </div>
+            <div class="mini-card__body">
+              <span>App Redesign</span>
+              <h3>Duolingo</h3>
+              <p>E-learning language app</p>
+            </div>
+          </a>
+          <a class="mini-card" href="helpuwell.html" style="--mini-bg: var(--blue-soft)">
+            <div class="mini-card__media">
+              <img src="../assets/img/thumb-helpuwell.png" alt="Help Ü Well app screen" width="380" height="379" loading="lazy">
+            </div>
+            <div class="mini-card__body">
+              <span>UX Design</span>
+              <h3>Help Ü Well</h3>
+              <p>Employee Assistance Program</p>
+            </div>
+          </a>
+          <article class="mini-card mini-card--static" style="--mini-bg: var(--cream-soft)">
+            <div class="mini-card__media">
+              <img src="../assets/img/thumb-ahc.png" alt="AHC strategy cover" width="381" height="379" loading="lazy">
+            </div>
+            <div class="mini-card__body">
+              <span>Strategy</span>
+              <h3>AHC (Carver Korea)</h3>
+              <p>Korean aesthetic brand</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__brand">
+        <img src="../assets/img/logo-minnie-park.png" alt="Minnie Park" width="144" height="31" loading="lazy">
+        <span>Minnie Park Design</span>
+      </div>
+      <div class="site-footer__links">
+        <a class="icon-link" href="mailto:parkminnie@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+          Email
+        </a>
+        <a class="icon-link" href="https://www.linkedin.com/in/minnie-park/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.48 2.48 0 1 0 0 4.96 2.48 2.48 0 0 0 0-4.96zM3 9.5h4v11H3zM9.5 9.5h3.83v1.5h.05c.53-.95 1.84-1.95 3.78-1.95 4.04 0 4.79 2.5 4.79 5.75V20.5h-4v-4.9c0-1.17-.02-2.68-1.73-2.68-1.73 0-2 1.27-2 2.59v4.99h-4z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+      <p class="site-footer__copy">© Minnie Park. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" data-lightbox>
+    <button class="lightbox__close" type="button" aria-label="Close image">×</button>
+    <img src="" alt="">
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

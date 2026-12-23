@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duolingo — App Redesign · Minnie Park</title>
+  <meta name="description" content="Duolingo app redesign case study by Minnie Park — UX research, interaction design and a dark-mode redesign of the language learning app.">
+  <meta property="og:title" content="Duolingo — App Redesign · Minnie Park">
+  <meta property="og:description" content="Duolingo app redesign case study — UX research, interaction design and dark-mode redesign.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700;800&family=Radley:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="../index.html" aria-label="Minnie Park — home">
+        <img src="../assets/img/logo-minnie-park.png" alt="Minnie Park" width="144" height="31">
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <details class="nav-dd">
+          <summary>Work</summary>
+          <ul class="nav-dd__menu">
+            <li><a href="duolingo.html" aria-current="page">Duolingo <small>App redesign</small></a></li>
+            <li><a href="helpuwell.html">Help Ü Well <small>UX design</small></a></li>
+            <li><a href="pokemongo.html">Pokémon Go <small>RWD</small></a></li>
+            <li class="is-disabled"><span>AHC <small>Strategy</small></span></li>
+          </ul>
+        </details>
+        <a href="../about.html">About</a>
+        <a class="nav-cta" href="mailto:parkminnie@gmail.com">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="project">
+      <header class="project-hero project-hero--duolingo" style="--hero-bg: #efffdf">
+        <div class="wrap project-hero__inner">
+          <div class="project-hero__copy">
+            <a class="back-link" href="../index.html#work">← All work</a>
+            <p class="project-kicker">App Redesign</p>
+            <h1>Duolingo</h1>
+            <p class="project-hero__sub">E-learning language app</p>
+            <ul class="chips">
+              <li>#case study</li>
+              <li>#UI/UX design</li>
+              <li>#mobile app</li>
+            </ul>
+          </div>
+          <div class="project-hero__media">
+            <img src="../assets/img/duolingo-character.png" alt="" class="project-hero__sticker" width="100" height="74">
+            <img src="../assets/img/duolingo-hero.png" alt="Duolingo app screens in dark mode" width="735" height="616">
+          </div>
+        </div>
+      </header>
+
+      <div class="wrap wrap--narrow project-body">
+        <!-- 01 · Design challenge -->
+        <section class="block" id="challenge">
+          <div class="block__head">
+            <span class="block__num">01</span>
+            <h2>Design Challenge</h2>
+          </div>
+          <p class="block__lead"><strong>How might we</strong> help users to <strong>easy to use, fun to play</strong> but constantly learning languages and <strong>keep the momentum</strong> in a long run?</p>
+          <p>Studies have shown that <strong>personalization and interactive communication</strong> could be the key value to support users maintaining their learnings.</p>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 02 · Business overview -->
+        <section class="block" id="overview">
+          <div class="block__head">
+            <span class="block__num">02</span>
+            <h2>Business Overview</h2>
+          </div>
+          <p>There is no doubt that Covid 19 has been changed our lives and accelerated to dive into digital worlds. Education Industry is one of kinds to directly impacted and accelerated for the growth of e-learning market. Here are some quick facts :</p>
+
+          <div class="stat-grid">
+            <div class="stat">
+              <span class="stat__value">1.8 B</span>
+              <span class="stat__label">learning foreign languages</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">25.4%</span>
+              <span class="stat__label">2019–25 CAGR of e-learning market</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">40.8%</span>
+              <span class="stat__label">of digital learning in learning mkt by 2025</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">Direct Impact</span>
+              <span class="stat__label">to accelerate the growth by Covid 19</span>
+            </div>
+          </div>
+
+          <p>Based on the research, <strong>the secret recipe of Duolingo</strong> is as below.</p>
+
+          <div class="split" style="margin-top: 22px">
+            <figure class="figure figure--plain">
+              <img src="../assets/img/duolingo-triangle.png" alt="More users → Teach better → More subscribers loop" width="318" height="238" class="zoomable" loading="lazy">
+            </figure>
+            <div>
+              <p>In fact, it’s quite simple. <strong>Try not to lose new users, offering to better courses with sophisticated technology, that would lead to premium subscription.</strong></p>
+              <p>Furthermore, <strong>its branding is well polished, and main characters are highly favorable by users.</strong></p>
+            </div>
+          </div>
+
+          <div class="split" style="margin-top: 28px">
+            <div>
+              <p style="font-size: 19px; color: var(--ink)">Then,.. Would Duolingo be a great business model?</p>
+              <p><strong>I think so.</strong></p>
+            </div>
+            <div>
+              <p style="font-size: 19px; color: var(--ink)">Then, would the app still have room for improvement?</p>
+              <p><strong>Yes! That was the main purpose to kick-off the project.</strong></p>
+            </div>
+          </div>
+
+          <div class="meta-grid">
+            <div class="meta-card meta-card--arrow">
+              <span class="meta-card__label">My role</span>
+              <ul>
+                <li>User Research,</li>
+                <li>ideation,</li>
+                <li>prototyping,</li>
+                <li>interaction design</li>
+              </ul>
+            </div>
+            <div class="meta-card meta-card--arrow">
+              <span class="meta-card__label">Duration</span>
+              <ul>
+                <li>6 weeks</li>
+              </ul>
+              <span class="meta-card__label" style="margin-top: 12px">Type</span>
+              <ul>
+                <li>Individual Project</li>
+              </ul>
+            </div>
+            <div class="meta-card meta-card--arrow">
+              <span class="meta-card__label">Tools</span>
+              <ul>
+                <li>Figma,</li>
+                <li>Miro,</li>
+                <li>MS Office,</li>
+                <li>some writing implements</li>
+              </ul>
+            </div>
+          </div>
+          <p class="muted" style="margin-top: 16px">*based on research, <strong>the darkmode</strong> was chosen as many users using the app during night time.</p>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 03 · Key problems & ideas -->
+        <section class="block" id="problems">
+          <div class="block__head">
+            <span class="block__num">03</span>
+            <h2>What I found, and how I tackled it</h2>
+          </div>
+
+          <div class="feature-grid">
+            <div class="feature-card">
+              <div class="feature-card__head">
+                <span class="feature-card__num">01</span>
+                <h3>Difficult to use</h3>
+              </div>
+              <ul>
+                <li>Hard to use each icons</li>
+                <li>Too broad display for lessons to search</li>
+                <li>Too many buttons at menu bar</li>
+              </ul>
+              <div class="feature-card__media">
+                <video src="../assets/img/duolingo-problem-demo.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of the original Duolingo home screen"></video>
+              </div>
+            </div>
+
+            <div class="feature-card feature-card--green">
+              <div class="feature-card__head">
+                <span class="feature-card__num">02</span>
+                <h3>Personal avatar &amp; re-arranged dashboard</h3>
+              </div>
+              <ul>
+                <li>Able to select personal avatar</li>
+                <li>Re-organized lessons</li>
+              </ul>
+              <div class="feature-card__media">
+                <img src="../assets/img/duolingo-01-dashboard.png" alt="Redesigned Duolingo dashboard with a personal avatar" width="267" height="557" class="zoomable" loading="lazy">
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-card__head">
+                <span class="feature-card__num">03</span>
+                <h3>Unable to save vocabs</h3>
+              </div>
+              <ul>
+                <li>Unable to recall vocabs</li>
+                <li>Small size of font to click words for explanation</li>
+              </ul>
+              <div class="feature-card__media">
+                <img src="../assets/img/duolingo-02-vocab.png" alt="Duolingo lesson screen with word tapping" width="259" height="548" class="zoomable" loading="lazy">
+              </div>
+            </div>
+
+            <div class="feature-card feature-card--green">
+              <div class="feature-card__head">
+                <span class="feature-card__num">04</span>
+                <h3>Included Notes</h3>
+              </div>
+              <ul>
+                <li>Introduced to Notes to add vocabs</li>
+                <li>Enlarged font size for words</li>
+              </ul>
+              <div class="feature-card__media">
+                <img src="../assets/img/duolingo-03-notes.png" alt="Duolingo lesson screen with a Notes panel for vocabulary" width="267" height="558" class="zoomable" loading="lazy">
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-card__head">
+                <span class="feature-card__num">05</span>
+                <h3>Need interaction with others</h3>
+              </div>
+              <ul>
+                <li>Lack of interaction with friends or other rankers</li>
+              </ul>
+              <div class="feature-card__media">
+                <img src="../assets/img/duolingo-04-league.png" alt="Duolingo leaderboard screen" width="259" height="548" class="zoomable" loading="lazy">
+              </div>
+            </div>
+
+            <div class="feature-card feature-card--green">
+              <div class="feature-card__head">
+                <span class="feature-card__num">06</span>
+                <h3>Introduce battle league in three ways</h3>
+              </div>
+              <ul>
+                <li>Introduce battle league to play a speed game with friends, others, or Duolingo</li>
+              </ul>
+              <div class="feature-card__media">
+                <img src="../assets/img/duolingo-05-battle.png" alt="Duolingo battle league screen" width="266" height="557" class="zoomable" loading="lazy">
+              </div>
+            </div>
+          </div>
+
+          <div class="split split--text-heavy" style="margin-top: 40px">
+            <p><strong>* Double diamond model</strong> by British Design Council has been applied to redesign the app.</p>
+            <figure class="figure figure--plain">
+              <img src="../assets/img/duolingo-double-diamond.jpg" alt="Double diamond model: Phase 1 Research, Phase 2 Explore, Phase 3 Develop &amp; Test, Phase 4 Deliver" width="956" height="601" class="zoomable" loading="lazy">
+            </figure>
+          </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 04 · Phase 1 research -->
+        <section class="block" id="research">
+          <div class="block__head">
+            <span class="block__num">04</span>
+            <h2>Phase 1 · Research</h2>
+          </div>
+          <p>In order to define any pain points or challenges that users are facing, three types of research were done as below — <strong>Primary Research</strong> mixed with moderated and unmoderated user interviews, and <strong>Secondary Research</strong> analyzing 200 users’ reviews on Google Play Store.</p>
+
+          <div class="stack" style="margin-top: 28px">
+            <div class="split split--top">
+              <div>
+                <span class="stat__value">200</span>
+                <p class="muted" style="margin-bottom: 10px">users with <strong>Secondary Research</strong></p>
+                <p>Affinity map has been drawn based upon gathered information of reviewing 200 users, written on Google Play Store.</p>
+              </div>
+              <figure class="figure">
+                <img src="../assets/img/duolingo-affinity-map.png" alt="Affinity mapping board of 200 Duolingo user reviews" width="1428" height="742" class="zoomable" loading="lazy">
+              </figure>
+            </div>
+
+            <div class="split split--top">
+              <div>
+                <span class="stat__value">4</span>
+                <p class="muted" style="margin-bottom: 10px">users with <strong>Primary Research</strong></p>
+                <p>Moderated and unmoderated user interviews were conducted to understand how people learn and where they lose momentum.</p>
+              </div>
+              <figure class="figure">
+                <img src="../assets/img/user-testing-laptop.png" alt="Interview session with a participant using a laptop" width="452" height="286" class="zoomable" loading="lazy">
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 05 · Design challenge -->
+        <section class="block" id="design-challenge">
+          <div class="block__head">
+            <span class="block__num">05</span>
+            <h2>Interview materials &amp; early sketches</h2>
+          </div>
+          <figure class="figure">
+            <img src="../assets/img/duolingo-challenge.png" alt="Duolingo user interview script and sketching materials" width="960" height="401" class="zoomable" loading="lazy">
+          </figure>
+
+          <div style="margin-top: 30px">
+            <a class="btn btn--accent" href="https://www.figma.com/file/WyM3WS6TJ58lDLjOTTD325/Duolingo?node-id=93%3A71" target="_blank" rel="noopener">View prototype ↗</a>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <section class="more-work" aria-label="More work">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-label">More work</span>
+            <h2>Other projects</h2>
+          </div>
+          <p><a href="../index.html#work">← Back to all work</a></p>
+        </div>
+        <div class="more-work__grid">
+          <a class="mini-card" href="helpuwell.html" style="--mini-bg: var(--blue-soft)">
+            <div class="mini-card__media">
+              <img src="../assets/img/thumb-helpuwell.png" alt="Help Ü Well app screen" width="380" height="379" loading="lazy">
+            </div>
+            <div class="mini-card__body">
+              <span>UX Design</span>
+              <h3>Help Ü Well</h3>
+              <p>Employee Assistance Program</p>
+            </div>
+          </a>
+          <a class="mini-card" href="pokemongo.html" style="--mini-bg: var(--pink-soft)">
+            <div class="mini-card__media">
+              <img src="../assets/img/thumb-pokemongo.png" alt="Pokémon Go responsive website" width="381" height="381" loading="lazy">
+            </div>
+            <div class="mini-card__body">
+              <span>RWD</span>
+              <h3>Pokémon Go</h3>
+              <p>AR mobile game official website</p>
+            </div>
+          </a>
+          <article class="mini-card mini-card--static" style="--mini-bg: var(--cream-soft)">
+            <div class="mini-card__media">
+              <img src="../assets/img/thumb-ahc.png" alt="AHC strategy cover" width="381" height="379" loading="lazy">
+            </div>
+            <div class="mini-card__body">
+              <span>Strategy</span>
+              <h3>AHC (Carver Korea)</h3>
+              <p>Korean aesthetic brand</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__brand">
+        <img src="../assets/img/logo-minnie-park.png" alt="Minnie Park" width="144" height="31" loading="lazy">
+        <span>Minnie Park Design</span>
+      </div>
+      <div class="site-footer__links">
+        <a class="icon-link" href="mailto:parkminnie@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+          Email
+        </a>
+        <a class="icon-link" href="https://www.linkedin.com/in/minnie-park/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.48 2.48 0 1 0 0 4.96 2.48 2.48 0 0 0 0-4.96zM3 9.5h4v11H3zM9.5 9.5h3.83v1.5h.05c.53-.95 1.84-1.95 3.78-1.95 4.04 0 4.79 2.5 4.79 5.75V20.5h-4v-4.9c0-1.17-.02-2.68-1.73-2.68-1.73 0-2 1.27-2 2.59v4.99h-4z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+      <p class="site-footer__copy">© Minnie Park. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" data-lightbox>
+    <button class="lightbox__close" type="button" aria-label="Close image">×</button>
+    <img src="" alt="">
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
